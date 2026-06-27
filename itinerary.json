@@ -1,0 +1,47 @@
+{
+    "tripName": "Amazing India Vacation",
+    "traveler": {
+        "name": "Gayathri Ravada",
+        "contact": {
+            "email":"gayathri.ravada@gmail.com",
+            "phone":"+1(636)-(312)-5654"
+        }
+    },
+    "destinations":[
+        {
+            "location": "Kerala",
+            "arrivalDate": "2026-12-10",
+            "departureDate": "2026-12-12",
+            "activities": [
+                {
+                    "title": "Houseboat Cruise in Alleppey",
+                    "time": "10:00 AM"
+                },
+                {
+                    "title": "Visit Munnar tea gardens",
+                    "time": "3:00 PM"
+                }
+                
+            ]
+        },
+        {
+            "location": "Visakhapatnam",
+            "arrivalDate": "2026-12-13",
+            "departureDate": "2026-12-15",
+            "activities": [
+                {
+                    "title": "Visit Rk Beach",
+                    "time": "6:00 AM"
+                },
+                {
+                    "title": "Explore kailasagiri Hill Park",
+                    "time": "5:00 PM"
+                }
+            ]
+        }
+
+    ]
+
+
+
+}
