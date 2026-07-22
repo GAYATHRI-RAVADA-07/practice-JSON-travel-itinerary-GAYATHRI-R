@@ -8,22 +8,41 @@
         }
     },
     "destinations":[
+        
         {
             "location": "Kerala",
             "arrivalDate": "2026-12-10",
             "departureDate": "2026-12-12",
             "activities": [
+
                 {
                     "title": "Houseboat Cruise in Alleppey",
-                    "time": "10:00 AM"
+                    "time": "10:00 AM",
+                    "transportation":
+                        {
+                           "mode": "flight",
+                           "cost": 16500
+                        }
                 },
+
                 {
                     "title": "Visit Munnar tea gardens",
-                    "time": "3:00 PM"
+                    "time": "3:00 PM",
+                     "transportation": 
+                         {
+                           "mode": "car",
+                           "cost": 2500
+                         }
                 }
                 
             ]
+
+            
+          
         },
+        
+
+
         {
             "location": "Visakhapatnam",
             "arrivalDate": "2026-12-13",
@@ -31,13 +50,56 @@
             "activities": [
                 {
                     "title": "Visit Rk Beach",
-                    "time": "6:00 AM"
+                    "time": "6:00 AM",
+                    "transportation": 
+                     {
+                            "mode": "train",
+                            "cost":  5000
+                     }
+                
                 },
+                
                 {
                     "title": "Explore kailasagiri Hill Park",
-                    "time": "5:00 PM"
+                    "time": "5:00 PM",
+                    "transportation": 
+                    {
+                        "mode": "shuttle",
+                        "cost":  2000
+                    }
                 }
             ]
+        },
+
+
+        
+        
+        {
+            "location": "Jammu & Kashmir",
+            "arrivalDate": "2026-12-17",
+            "departureDate": "2026-12-19",
+            "activities": [
+                {
+                    "title": "Gulmarg for skiing",
+                    "time": "10:00 AM",
+                    "transportation":
+                      {
+                          "mode": "flight",
+                         "cost": 25000
+                      }
+                },
+                {
+                    "title": "Pahalgam",
+                    "time": "5:00 PM",
+                    "transportation":
+                      {
+                         "mode": "bus",
+                         "cost": 1000
+                      }
+                }
+            ]
+
+            
         }
 
     ]
